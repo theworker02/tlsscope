@@ -12,7 +12,7 @@ Inspect a live TLS handshake from the command line. Print the certificate chain,
 
 [![CI](https://github.com/theworker02/tlsscope/actions/workflows/ci.yml/badge.svg)](https://github.com/theworker02/tlsscope/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@magnexis/tlsscope.svg)](https://www.npmjs.com/package/@magnexis/tlsscope)
-[![license](https://img.shields.io/badge/license-Proprietary%20(source--available)-blue.svg)](LICENSE)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ## Install
 
@@ -89,14 +89,14 @@ npm run build
 
 ## License
 
-**Source-available proprietary** â€” evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See the historical [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
 
 
 ---
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 ## Status
 
